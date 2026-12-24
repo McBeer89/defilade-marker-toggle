@@ -1,0 +1,9 @@
+{
+	"id": "marker_toggle",
+	"name": "Marker Toggle",
+	"short_name": "Markers",
+	"version": "1.0.0",
+	"author": "McBeer89",
+	"description": "For Foot Soldier: the Home key hides the markers over towns and bases while you are in first person, and shows them again. The command view keeps them. Offline only.",
+	"entry": "main.gd"
+}
